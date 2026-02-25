@@ -1,0 +1,18 @@
+import java.util.Scanner;
+
+public class usecase3 {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Enter string to reverse check: ");
+        String input = scanner.nextLine();
+
+        String reversed = "";
+        for (int i = input.length() - 1; i >= 0; i--) {
+            reversed += input.charAt(i);
+        }
+
+        System.out.println("Input: " + input);
+        System.out.println("Is Palindrome?: " + input.equals(reversed));
+        scanner.close();
+    }
+}
